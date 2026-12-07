@@ -15,11 +15,11 @@
 3. Dépôt > **Settings > Pages** > Source : *Deploy from a branch*, branche `main`, dossier `/ (root)` > Save.
 4. Après ~1 min : `https://VOTRE-PSEUDO.github.io/kalilok/` (HTTPS, requis pour le GPS).
 
-## 3. Utilisation sur Android
-1. Ouvrez l'URL dans Chrome, créez un compte, puis **créez un groupe** (un seul ami le fait).
-2. Les autres créent leur compte et **rejoignent** avec le code affiché en haut de l'écran. Le téléphone saisi doit être le même que celui enregistré dans « Mes amis » : c'est ainsi que l'ami est relié à son compte (simple clé de correspondance, pas une preuve d'identité).
-3. Menu ⋮ > **Ajouter à l'écran d'accueil / Installer l'application**.
-4. Onglet Localisation : activez « Partager ma position », autorisez la localisation, définissez le point de référence.
+## 3. Utilisation
+1. Ouvrez l'URL du site, créez un compte, puis dans l'onglet **Groupes** choisissez un pseudo et créez un groupe (ou rejoignez-en un avec son code).
+2. Le code d'invitation s'affiche dans la liste (bouton 📋 pour le copier). Vos amis entrent ce code : ils apparaissent aussitôt dans l'onglet **Localisation**.
+3. Vous pouvez être dans plusieurs groupes (liste déroulante dans « Localisation »). Le partage de position et le point de référence sont propres à chaque groupe.
+4. Bouton 🚪 pour quitter un groupe (un groupe sans membre est supprimé).
 
 ## Limites
 - Le navigateur n'envoie la position que si l'app est ouverte à l'écran (un verrou d'écran est demandé quand c'est possible). Pas de suivi en arrière-plan.
@@ -27,4 +27,4 @@
 - Position plus vieille que 2 min = indisponible (`STALE_MS` dans `config.js`).
 
 ## Rôle des fichiers
-index.html (structure) · style.css (design) · app.js (logique/UI) · auth.js (connexion) · database.js (Supabase) · geolocation.js (GPS, distance) · config.js (clés publiques, rayon) · schema.sql (base + sécurité) · manifest.json / service-worker.js / icon-*.png (PWA)
+index.html (structure) · style.css (design) · app.js (logique/UI : groupes, localisation) · auth.js (connexion) · database.js (Supabase) · geolocation.js (GPS, distance) · config.js (clés publiques, rayon) · schema.sql (base + sécurité ; à exécuter dans Supabase) · manifest.json / service-worker.js / icon-*.png (PWA)
