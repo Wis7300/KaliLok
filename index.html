@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>KaliLok</title></head>
+<body>
+<div id="toast" hidden></div>
+
+<main id="auth" class="screen" hidden>
+  <h1>📍 KaliLok</h1><p class="muted">Retrouvez vos amis à proximité.</p>
+  <form id="auth-form">
+    <input id="email" type="email" placeholder="E-mail" required autocomplete="email">
+    <input id="password" type="password" placeholder="Mot de passe (6 caractères min.)" required minlength="6" autocomplete="current-password">
+    <button class="btn" data-mode="in">Se connecter</button>
+    <button class="btn alt" data-mode="up">Créer un compte</button>
+  </form>
+</main>
+
+<main id="group" class="screen" hidden>
+  <h1>Votre groupe</h1>
+  <input id="g-pseudo" placeholder="Votre pseudo" required>
+  <input id="g-phone" type="tel" placeholder="Votre numéro de téléphone" required>
+  <h2>Créer un groupe</h2>
+  <input id="g-name" placeholder="Nom du groupe">
+  <button id="g-create" class="btn">Créer</button>
+  <h2>Ou rejoindre</h2>
+  <input id="g-code" placeholder="Code d'invitation">
+  <button id="g-join" class="btn alt">Rejoindre</button>
+  <button id="g-logout" class="link">Se déconnecter</button>
+</main>
+
+<div id="main" hidden>
+  <header><strong>📍 KaliLok</strong><span id="group-info" class="muted"></span></header>
+  <section id="tab-friends" class="screen">
+    <form id="friend-form">
+      <input id="f-name" placeholder="Nom ou pseudo" required>
+      <input id="f-phone" type="tel" placeholder="Téléphone" required>
+      <button class="btn" id="f-submit">Ajouter</button>
+      <button type="button" class="btn alt" id="f-cancel" hidden>Annuler</button>
+    </form>
+    <ul id="friends-list" class="list"></ul>
+  </section>
+  <section id="tab-loc" class="screen" hidden>
+    <div class="card">
+      <label class="row"><input type="checkbox" id="share"> Partager ma position</label>
+      <div id="me" class="muted"></div>
+      <div id="ref" class="muted"></div>
+      <button class="btn" id="ref-here">📌 Point de référence = ma position</button>
+      <form id="ref-form" class="row">
+        <input id="ref-lat" placeholder="Latitude" inputmode="decimal" required>
+        <input id="ref-lng" placeholder="Longitude" inputmode="decimal" required>
+        <button class="btn alt">OK</button>
+      </form>
+      <a id="ref-map" target="_blank" rel="noopener" hidden>Voir sur OpenStreetMap</a>
+    </div>
+    <ul id="loc-list" class="list"></ul>
+    <p id="updated" class="muted"></p>
+    <p class="muted small">Le suivi ne fonctionne que si l'application reste ouverte à l'écran.</p>
+  </section>
+  <nav>
+    <button data-tab="friends" class="active">👥 Mes amis</button>
+    <button data-tab="loc">📍 Localisation</button>
+  </nav>
+  <button id="logout" class="link">Déconnexion</button>
+</div>
+<script type="module" src="app.js"></script>
+</body></html>

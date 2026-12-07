@@ -1,0 +1,26 @@
+:root{--bg:#f4f7f6;--card:#fff;--txt:#14201e;--mut:#64748b;--pri:#0f766e;--ok:#16a34a;--ko:#dc2626;--na:#94a3b8}
+*{box-sizing:border-box}
+body{margin:0;font:16px system-ui,sans-serif;background:var(--bg);color:var(--txt);padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+.screen{max-width:560px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:var(--pri);color:#fff}
+header .muted{color:#d1fae5}
+h1{margin:.5em 0}h2{font-size:1.05rem;margin:1.2em 0 .4em}
+input{width:100%;padding:14px;margin:6px 0;border:1px solid #cbd5e1;border-radius:12px;font-size:1rem}
+input[type=checkbox]{width:24px;height:24px;margin:0}
+.btn{width:100%;min-height:48px;margin:6px 0;border:0;border-radius:12px;background:var(--pri);color:#fff;font-size:1rem;font-weight:600}
+.btn.alt{background:#e2e8f0;color:var(--txt)}
+.link{display:block;margin:12px auto;background:none;border:0;color:var(--mut);text-decoration:underline;padding:12px}
+.card{background:var(--card);border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px #0002}
+.row{display:flex;gap:8px;align-items:center}
+.list{list-style:none;padding:0;margin:0}
+.list li{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:14px;padding:12px;margin-bottom:8px;box-shadow:0 1px 3px #0002}
+.list .grow{flex:1;min-width:0}.list small{display:block;color:var(--mut)}
+.list button{min-width:44px;min-height:44px;border:0;border-radius:10px;background:#e2e8f0;font-size:1.1rem}
+.dot{width:20px;height:20px;border-radius:50%;flex:none}
+.near .dot{background:var(--ok)}.far .dot{background:var(--ko)}.na .dot{background:var(--na)}
+.muted{color:var(--mut)}.small{font-size:.85rem}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid #e2e8f0;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;min-height:60px;border:0;background:none;font-size:1rem;color:var(--mut)}
+nav button.active{color:var(--pri);font-weight:700}
+#toast{position:fixed;top:12px;left:50%;transform:translateX(-50%);background:#14201e;color:#fff;padding:12px 18px;border-radius:12px;z-index:9;max-width:90%}
+[hidden]{display:none!important}
