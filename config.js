@@ -3,4 +3,4 @@
 export const SUPABASE_URL = "https://znhxvauxndjgvnaxuitr.supabase.co";
 export const SUPABASE_ANON_KEY = "sb_publishable_8TXnDhbUO3g_P7DomhoJtg_weqIlFmV";
 export const RADIUS_M = 27;          // rayon de proximité
-export const STALE_MS = 10 * 60 * 1000; // position considérée indisponible après 2 min
+export const STALE_MS = 60 * 60 * 1000; // position considérée indisponible après 2 min
